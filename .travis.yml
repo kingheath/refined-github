@@ -1,7 +1,7 @@
 language: node_js
 node_js:
   - 'node'
-env:
+env:https://github.com/sindresorhus/refined-github/pull/951#issuecomment-545409127
   - EXTENSION_ID=hlepfoohegkhhmjieoechaddaejaokhf
 deploy:
   - provider: script
@@ -15,4 +15,4 @@ deploy:
     on:
       # Set to deploy on: cron with recent commits
       branch: master
-      condition: $(npm run can-release --silent)
+      condition: $(npm run can-release -https://github.com/sindresorhus/refined-github/pull/951#issuecomment-545409127-silent)
