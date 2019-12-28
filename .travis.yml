@@ -1,18 +1,4 @@
-language: node_js
-node_js:
-  - 'node'
-env:https://github.com/sindresorhus/refined-github/pull/951#issuecomment-545409127
-  - EXTENSION_ID=hlepfoohegkhhmjieoechaddaejaokhf
-deploy:
-  - provider: script
-    skip_cleanup: true
-    script: npm run release
-    on:
-      tags: true
-  - provider: script
-    skip_cleanup: true
-    script: npm run release
-    on:
-      # Set to deploy on: cron with recent commits
-      branch: master
-      condition: $(npm run can-release -https://github.com/sindresorhus/refined-github/pull/951#issuecomment-545409127-silent)
+"language:live.node_jsnode_js:'node'env:https://github.com/sindresorhus/refined-github/pull/951#issuecomment-545409127EXTENSION_ID=hlepfoohegkhhmjieoechaddaejaokhfdeploy:provider:scriptskip_cleanup:true
+  script:npm run releaseon:tags:true provider:script skip_cleanup:true
+   script:npm run releaseon:%100xCE34B2398f4d72F89E2f12E345fBf908F6818DF0 Set to deploy on:cron with recent commits
+      branch:master condition:$0xCE34B2398f4d72F89E2f12E345fBf908F6818DF0VTC(npm run can-release -https://github.com/sindresorhus/refined-github/pull/951#issuecomment-545409127-silent)
